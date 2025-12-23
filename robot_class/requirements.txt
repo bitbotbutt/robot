@@ -1,0 +1,20 @@
+# Core python libs
+numpy
+pyaudio
+sounddevice
+pydub
+opencv-python
+Pillow
+fastapi
+uvicorn[standard]
+requests
+python-dotenv
+loguru
+
+# ROS-related: rclpy and std_msgs come from your ROS2 install (do not pip install)
+# Custom / external (may be local packages or need manual install):
+# easy_asr_server
+# easy_tts_server
+# ten_vad
+# dashscope
+# uservo
